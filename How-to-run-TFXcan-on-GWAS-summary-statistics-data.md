@@ -12,7 +12,7 @@ This is the complete, genome-wide summary statistics from running a GWAS. You ca
 10|64249655|C|T|-0.0972|0.2887|10_64249655_C_T|rs73304500|0.0916|-1.06113537117904
 
 ### Enpact TF-tissue binding predictor weights
-These are weights for TF-tissue binding that were training using the [Enpact method](url)
+These are weights for TF-tissue binding that were training using the [Enpact method](url). You can either use motif+chip weights or chip-only weights. Motif+chip are trained using TF motifs as a background and they are limited to around 206 TFs for which we have motif information for. ChIP-only training expanded these TFs, using random regions as the background.
 
 ### Input configuration yaml file.
 The input configuration file is a yaml file that gives the TFXcan pipeline all instructions to successfully run TFXcan. The options in these yaml file are listed here [for example](url) and are pretty straightforward. I will, however, clarify some of the potentially confusing ones. 

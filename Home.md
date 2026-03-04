@@ -20,3 +20,5 @@ flowchart TD;
 ```
 
 Pretty complicated!
+
+The final result of TFXcan is the association between the transcription factor and the GWAS trait. 
